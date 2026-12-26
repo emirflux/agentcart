@@ -8,6 +8,8 @@
 
 *GEO asks "Did AI mention my name?" AgentCart tests what comes next: **can three autonomous agents actually read your store, trust your protocols (`JSON-LD`, `text/markdown`, `/llms.txt`, `UCP`, `A2A`), and place the order — or do you lose the sale to HTTP 403?***
 
+[![CI](https://github.com/emirflux/agentcart/actions/workflows/ci.yml/badge.svg)](https://github.com/emirflux/agentcart/actions/workflows/ci.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/emirflux/agentcart/badge)](https://scorecard.dev/viewer/?uri=github.com/emirflux/agentcart)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6d38f5.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/Node-18%2B%20zero%20deps-10B981.svg)](package.json)
 [![Live Arena](https://img.shields.io/badge/Live-ornitorank.me%2Farena-6d38f5.svg)](https://ornitorank.me/arena)
