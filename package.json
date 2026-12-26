@@ -1,0 +1,40 @@
+{
+  "name": "agentcart",
+  "version": "0.1.0",
+  "description": "Open-source 3-Agent Autonomous Commerce Arena (Buyer + Auditor/KYA + Settlement) with virtual wallet, slimdom extraction & economic decision traces.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "agentcart": "./bin/agentcart.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "data/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "ai-agents",
+    "agentic-commerce",
+    "mcp",
+    "ucp",
+    "a2a",
+    "slimdom",
+    "virtual-wallet",
+    "multi-agent",
+    "benchmark",
+    "cli"
+  ],
+  "author": "Emir / OrnitoRank (https://ornitorank.me)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/emirflux/agentcart.git"
+  },
+  "homepage": "https://ornitorank.me/arena",
+  "bugs": {
+    "url": "https://github.com/emirflux/agentcart/issues"
+  }
+}

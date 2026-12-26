@@ -1,0 +1,50 @@
+{
+  "turkey-ecom": {
+    "label": "Turkey E-Commerce Arena",
+    "task": "Find a reliable store to buy wireless electronics or apparel under $500",
+    "budgetUsd": 500,
+    "kind": "commerce",
+    "urls": [
+      "https://www.trendyol.com/",
+      "https://www.hepsiburada.com/",
+      "https://www.mediamarkt.com.tr/",
+      "https://www.n11.com/",
+      "https://www.teknosa.com/",
+      "https://www.lcw.com/",
+      "https://www.decathlon.com.tr/",
+      "https://www.vatanbilgisayar.com/",
+      "https://www.mavi.com/",
+      "https://www.amazon.com.tr/"
+    ]
+  },
+  "global-tech": {
+    "label": "Global Tech Shopping Arena",
+    "task": "Buy pro computer peripherals or gear under $500 from an agent-readable store",
+    "budgetUsd": 500,
+    "kind": "commerce",
+    "urls": [
+      "https://www.logitech.com/en-us",
+      "https://www.target.com/",
+      "https://www.keychron.com/",
+      "https://www.nike.com/",
+      "https://www.decathlon.com/",
+      "https://electronics.sony.com/",
+      "https://www.bhphotovideo.com/",
+      "https://www.amazon.com/"
+    ]
+  },
+  "saas-sdk": {
+    "label": "SaaS / SDK Procurement Arena",
+    "task": "Select an auth, database, or billing SDK with clean agent-readable docs under $50/mo",
+    "budgetUsd": 50,
+    "kind": "sdk",
+    "urls": [
+      "https://clerk.com/docs",
+      "https://resend.com/docs",
+      "https://docs.stripe.com",
+      "https://neon.tech/docs",
+      "https://docs.kinde.com",
+      "https://docs.lemonsqueezy.com"
+    ]
+  }
+}

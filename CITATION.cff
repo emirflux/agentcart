@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "AgentCart: Open-Source 3-Agent Autonomous Commerce Arena"
+message: "If you use AgentCart or its Economic Decision Trace dataset in articles, evaluations, or research, please cite it as below."
+type: software
+authors:
+  - family-names: "OrnitoRank"
+    alias: "emirflux"
+    orcid: "https://orcid.org/0009-0006-5144-8464"
+    website: "https://ornitorank.me"
+repository-code: "https://github.com/emirflux/agentcart"
+url: "https://ornitorank.me/arena"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-26"
+keywords:
+  - ai-agents
+  - agentic-commerce
+  - multi-agent
+  - mcp
+  - ucp
+  - a2a
+  - slimdom
+  - benchmark
