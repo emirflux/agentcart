@@ -141,6 +141,14 @@ async function safeFetch(url, headers = {}, timeoutMs = 9000) {
   }
 }
 
+export function classifyProbeState(res, isMatch) {
+  if (isMatch) return "found";
+  if (!res || !res.ok || res.status === 0) return "error";
+  if (res.status === 403 || res.status === 429 || res.status === 503) return "blocked";
+  if (res.status === 404 || res.status === 410) return "missing";
+  return "error";
+}
+
 export async function inspectCandidate(rawUrl, kind = "commerce") {
   const normalized = /^https?:\/\//i.test(rawUrl) ? rawUrl : `https://${rawUrl}`;
   const parsed = new URL(normalized);
@@ -234,8 +242,14 @@ export async function inspectCandidate(rawUrl, kind = "commerce") {
       jsonLdTypes: jsonld.types.slice(0, 6),
       textMarkdown: supportsMarkdown,
       llmsTxt: hasLlmsTxt,
+      llmsTxtStatus: llmsRes.status,
+      llmsTxtState: classifyProbeState(llmsRes, hasLlmsTxt),
       ucp: hasUcp,
+      ucpStatus: ucpRes.status,
+      ucpState: classifyProbeState(ucpRes, hasUcp),
       a2aAgentCard: hasA2a,
+      a2aAgentCardStatus: a2aRes.status,
+      a2aAgentCardState: classifyProbeState(a2aRes, hasA2a),
     },
     frictions,
   };

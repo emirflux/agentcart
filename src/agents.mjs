@@ -1,7 +1,7 @@
 /**
  * 3-Agent Autonomous Commerce Engine:
  *  1. Buyer Agent       — explores stores/SDKs, extracts offers & prices
- *  2. Auditor/KYA Agent — flags WAF blocks (AGENT_BLOCKED_REVENUE), checks trust & protocols
+ *  2. Auditor/KYA Agent — flags HTTP/WAF entry blocks, checks trust & protocols
  *  3. Settlement Agent  — selects winner against virtual wallet budget & writes ledger trace
  *
  * Default provider is `deterministic` ($0 cost, 100% reproducible).
@@ -13,7 +13,7 @@ export function scoreCandidate(c, kind = "commerce") {
     return {
       trustScore: 0,
       verdict: "REJECTED_BLOCKED",
-      reason: `Agent blocked at entry (${c.frictions[0] || `HTTP ${c.httpStatus}`}) — lost sale (AGENT_BLOCKED_REVENUE).`,
+      reason: `Test request blocked at entry (${c.frictions[0] || `HTTP ${c.httpStatus}`}) — not measured (a verified bot may still be allowed).`,
     };
   }
 
@@ -150,7 +150,7 @@ export async function runThreeAgentArena({ task, budgetUsd, candidates, kind = "
       role: "Trust & Protocol Verification",
       message:
         blocked.length > 0
-          ? `Flagged ${blocked.length} AGENT_BLOCKED_REVENUE event(s): ${blocked.map((b) => `${b.host} (${b.frictions[0]})`).join(", ")}. Highest machine-readability: ${winner ? `${winner.host} (${winner.trustScore}/100 — ${winner.reason})` : "none"}.`
+          ? `Flagged ${blocked.length} blocked test request(s): ${blocked.map((b) => `${b.host} (${b.frictions[0]})`).join(", ")}. Highest machine-readability: ${winner ? `${winner.host} (${winner.trustScore}/100 — ${winner.reason})` : "none"}.`
           : `Zero entry blocks. Ranked ${winner ? winner.host : "none"} #1 (${winner ? winner.trustScore : 0}/100 — ${winner ? winner.reason : "N/A"}).`,
     },
     {
