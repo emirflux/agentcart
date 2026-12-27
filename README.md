@@ -14,7 +14,8 @@
 [![Node](https://img.shields.io/badge/Node-18%2B%20zero%20deps-10B981.svg)](package.json)
 [![Live Arena](https://img.shields.io/badge/Live-ornitorank.me%2Farena-6d38f5.svg)](https://ornitorank.me/arena)
 
-<img src="assets/agentcart-demo-animated.svg" width="880" alt="AgentCart 3-Agent Autonomous Commerce Arena Demo">
+<img src="assets/agentcart-hero.webp" width="880" alt="AgentCart 3-Agent Autonomous Commerce Arena Hero Demo">
+<p><sub><a href="https://github.com/emirflux/agentcart/releases/download/v0.1.0/agentcart-github-hero-github-under10mb.mp4">Watch full 1080p MP4 (22s)</a> · <a href="https://ornitorank.me/arena?utm_source=github&utm_medium=agentcart">Try Live Web Sandbox</a></sub></p>
 
 </div>
 
