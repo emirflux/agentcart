@@ -6,7 +6,8 @@
 
 **开源三智能体自主商务沙箱（`Buyer` 买手 → `Auditor/KYA` 审计 → `Settlement` 结算）：内置虚拟钱包、[`slimdom`](https://github.com/emirflux/slimdom) Rust 极速解析与经济决策轨迹（Economic Decision Trace）。**
 
-<img src="assets/agentcart-demo-animated.svg" width="880" alt="AgentCart 三智能体自主商务沙箱演示">
+<img src="assets/agentcart-hero.webp" width="880" alt="AgentCart 三智能体自主商务沙箱演示">
+<p><sub><a href="https://github.com/emirflux/agentcart/releases/download/v0.1.0/agentcart-github-hero-github-under10mb.mp4">观看完整 1080p MP4（22 秒）</a> · <a href="https://ornitorank.me/arena?utm_source=github&utm_medium=agentcart_zh">在线体验沙箱</a></sub></p>
 
 </div>
 
