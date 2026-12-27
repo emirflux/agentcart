@@ -7,6 +7,9 @@
   "bin": {
     "agentcart": "./bin/agentcart.mjs"
   },
+  "scripts": {
+    "test": "node --test"
+  },
   "files": [
     "bin/",
     "src/",
